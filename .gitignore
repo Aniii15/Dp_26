@@ -10,3 +10,9 @@ image_stitching/**/_rejected/
 
 poster/assets/_[a-z]*.png
 poster/assets/mosaic_*.png
+
+# CAD: SolidWorks/Office lock files, Windows folder files, and the
+# downloaded .zip archives (their extracted folders are committed instead)
+~$*
+desktop.ini
+cad/**/*.zip

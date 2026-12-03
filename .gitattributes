@@ -1,0 +1,2 @@
+# Store CAD files byte-for-byte (no line-ending conversion)
+cad/** binary

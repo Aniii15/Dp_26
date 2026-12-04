@@ -20,3 +20,5 @@ cad/**/*.zip
 # ESP-IDF build output
 esp32_stepper/build/
 esp32_stepper/sdkconfig.old
+esp32_motors/build/
+esp32_motors/sdkconfig.old

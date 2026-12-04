@@ -16,3 +16,7 @@ poster/assets/mosaic_*.png
 ~$*
 desktop.ini
 cad/**/*.zip
+
+# ESP-IDF build output
+esp32_stepper/build/
+esp32_stepper/sdkconfig.old
